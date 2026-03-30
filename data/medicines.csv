@@ -1,0 +1,11 @@
+"medicine_id","name","price","stock"
+1,"Paracetamol",20.5,500
+2,"Ibuprofen",35.0,300
+3,"Amoxicillin",80.0,200
+4,"Cough Syrup",60.0,150
+5,"Vitamin D",120.0,250
+6,"Insulin",500.0,45
+7,"Aspirin",25.0,400
+8,"Metformin",90.0,180
+9,"Antacid",45.0,30
+10,"Azithromycin",150.0,130
