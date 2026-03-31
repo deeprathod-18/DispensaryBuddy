@@ -6,7 +6,6 @@ This project analyzes dispensary appointment data to uncover patterns in patient
 
 The goal is to derive actionable insights such as peak appointment hours, no-show trends, and inventory requirements.
 
----
 
 ## 📊 Dataset
 
@@ -14,14 +13,12 @@ The goal is to derive actionable insights such as peak appointment hours, no-sho
 https://github.com/abhirup-ghosh/medical-appointment-no-shows
 
 * Includes:
-
   * Patients data
   * Appointments data
   * Doctors data
   * Medicines data
   * Prescriptions data (generated)
 
----
 
 ## 🛠 Tech Stack
 
@@ -30,7 +27,6 @@ https://github.com/abhirup-ghosh/medical-appointment-no-shows
 * **Libraries:** Pandas, Matplotlib
 * **Tools:** Jupyter Notebook, VS Code, MySQL Workbench
 
----
 
 ## ⚙️ Steps Performed
 
@@ -67,18 +63,16 @@ https://github.com/abhirup-ghosh/medical-appointment-no-shows
   * No-show trends
 * Visualized results using Python
 
----
 
 ## 📈 Key Insights
 
-* 📌 Peak appointment hours occur during morning and early evening
-* 📌 No-show rate indicates significant patient drop-off
-* 📌 Certain medicines are consistently high in demand
-* 📌 Some medicines are frequently low in stock, indicating supply gaps
-* 📌 Doctor workload is unevenly distributed
-* 📌 Revenue is driven by a small subset of frequently prescribed medicines
+* Peak appointment hours occur during morning and early evening
+* No-show rate indicates significant patient drop-off
+* Certain medicines are consistently high in demand
+* Some medicines are frequently low in stock, indicating supply gaps
+* Doctor workload is unevenly distributed
+* Revenue is driven by a small subset of frequently prescribed medicines
 
----
 
 ## 📌 Conclusion
 
