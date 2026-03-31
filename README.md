@@ -1,4 +1,4 @@
-# 🏥 Hospital Appointment & Prescription Analysis
+# 🏥 DispensaryBuddy
 
 ## 📌 Project Overview
 
